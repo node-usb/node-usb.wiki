@@ -31,7 +31,7 @@ npm run full-test
 
 Ensure all local changes are are committed to the main branch
 
-## Tag
+## Tag & Push
 
 Use the `package.json` version number with a `v` prefix in the format `vX.X.X` (e.g. v1.6.5)
 
