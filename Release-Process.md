@@ -1,9 +1,9 @@
 ## Checkout the main branch
 
 ```bash
-> git checkout master
-> git pull
-> git submodule update --init
+git checkout master
+git pull
+git submodule update --init
 ```
 
 ## Version
@@ -15,8 +15,8 @@ Bump the `package.json` version number
 Build the package locally and audit any dependencies to produce an up-to-date `package-lock.json`
 
 ```bash
-> rm -rf node_modules
-> npm i
+rm -rf node_modules
+npm i
 ```
 
 ## Test
@@ -24,7 +24,7 @@ Build the package locally and audit any dependencies to produce an up-to-date `p
 Have a compatible physical test device set up and connected to the local machine. ([Details](https://github.com/node-usb/node-usb-test-firmware))
 
 ```bash
-> npm run full-test
+npm run full-test
 ```
 
 ## Commit
@@ -36,8 +36,8 @@ Ensure all local changes are are committed to the main branch
 Use the vX.X.X version format (e.g. v1.6.5)
 
 ```bash
-> git tag <tagname>
-> git push --atomic origin master <tagname>
+git tag <tagname>
+git push --atomic origin master <tagname>
 ```
 
 ## Prebuilds
@@ -61,11 +61,11 @@ Before publishing, manually create the rest and upload them to the release:
 To undertake a normal (latest) npm publish run:
 
 ```bash
-> npm publish
+npm publish
 ```
 
 To specify a tag (e.g, testing, alpha) use:
 
 ```bash
-> npm publish --tag <tagname>
+npm publish --tag <tagname>
 ```
