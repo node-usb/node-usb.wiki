@@ -56,16 +56,28 @@ Before publishing, manually create the rest and upload them to the release:
 - Linux Arm (RPi 32) [usb-v2.0.0-alpha.1-napi-v4-linux-arm.tar.gz]
 - Linux Arm64 (RPi 64) [usb-v2.0.0-alpha.1-napi-v4-linux-arm64.tar.gz]
 
-As follows:
+### Prebuild Steps
+
+On the target system, follow the release steps above:
 
 - Checkout
 - Build
 - Test
-- Prebuild
+
+Then prebuild locally
 
 ```bash
 rm -rf prebuilds
 npm run prebuild
+```
+
+### RPi Notes
+
+Rob's test RPis are accessible using ssh
+
+```bash
+ssh pi@rpi.local
+ssh pi@rpi64.local
 ```
 
 ## Publish
