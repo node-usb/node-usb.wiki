@@ -56,6 +56,18 @@ Before publishing, manually create the rest and upload them to the release:
 - Linux Arm (RPi 32) [usb-v2.0.0-alpha.1-napi-v4-linux-arm.tar.gz]
 - Linux Arm64 (RPi 64) [usb-v2.0.0-alpha.1-napi-v4-linux-arm64.tar.gz]
 
+As follows:
+
+- Checkout
+- Build
+- Test
+- Prebuild
+
+```bash
+rm -rf prebuilds
+npm run prebuild
+```
+
 ## Publish
 
 To undertake a normal (latest) npm publish run:
