@@ -8,7 +8,7 @@ git submodule update --init
 
 ## Version
 
-Bump the `package.json` version number
+Bump the `package.json` version number as appropriate.
 
 ## Build
 
@@ -33,7 +33,7 @@ Ensure all local changes are are committed to the main branch
 
 ## Tag
 
-Use the vX.X.X version format (e.g. v1.6.5)
+Use the `package.json` version number with a `v` prefix in the format `vX.X.X` (e.g. v1.6.5)
 
 ```bash
 git tag <tagname>
