@@ -29,7 +29,7 @@ npm run full-test
 
 ## Commit
 
-Ensure all local changes are are committed to the main branch
+Ensure all local changes are staged and committed (and not pushed) to the main branch
 
 ## Tag & Push
 
@@ -42,42 +42,12 @@ git push --atomic origin master <tagname>
 
 ## Prebuilds
 
-When a tag is pushed, the GH actions system will automatically create the following prebuilt binaries for the [release](https://github.com/tessel/node-usb/releases):
+When a tag is pushed, the GH actions system will automatically create prebuildify binaries for the [release](https://github.com/node-usb/node-usb/releases)
 
-- Windows 32 [usb-v2.0.0-alpha.1-napi-v4-win32-ia32.tar.gz]
-- Windows 64 [usb-v2.0.0-alpha.1-napi-v4-win32-x64.tar.gz]
-- Darwin 64 (Apple Intel) [usb-v2.0.0-alpha.1-napi-v4-darwin-x64.tar.gz]
-- Linux 64 [usb-v2.0.0-alpha.1-napi-v4-linux-x64.tar.gz]
-
-Before publishing, manually create the rest and upload them to the release:
-
-- Darwin Arm64 (Apple M1) [usb-<tagname>-napi-v4-darwin-arm64.tar.gz]
-- Linux 32 [usb-v2.0.0-alpha.1-napi-v4-linux-ia32.tar.gz]
-- Linux Arm (RPi 32) [usb-v2.0.0-alpha.1-napi-v4-linux-arm.tar.gz]
-- Linux Arm64 (RPi 64) [usb-v2.0.0-alpha.1-napi-v4-linux-arm64.tar.gz]
-
-### Prebuild Steps
-
-On the target system, follow the release steps above:
-
-- Checkout
-- Build
-- Test
-
-Then prebuild locally
+Once the Github action has completed, download these binaries by running:
 
 ```bash
-rm -rf prebuilds
-npm run prebuild
-```
-
-### RPi Notes
-
-Rob's test RPis are accessible using ssh
-
-```bash
-ssh pi@rpi.local
-ssh pi@rpi64.local
+npm run prebuild-download
 ```
 
 ## Publish
