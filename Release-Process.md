@@ -44,7 +44,7 @@ git push --atomic origin master <tagname>
 
 When a tag is pushed, the GH actions system will automatically create prebuildify binaries for the [release](https://github.com/node-usb/node-usb/releases)
 
-Once the Github action has completed, download these binaries by running:
+Once the [Github action](https://github.com/node-usb/node-usb/actions) has completed, download these binaries by running:
 
 ```bash
 npm run prebuild-download
