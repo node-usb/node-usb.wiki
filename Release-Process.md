@@ -27,6 +27,10 @@ Have a compatible physical test device set up and connected to the local machine
 npm run full-test
 ```
 
+## Changelog
+
+Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/master/CHANGELOG.md) to reflect all changes in this release
+
 ## Commit
 
 Ensure all local changes are staged and committed (and not pushed) to the main branch
