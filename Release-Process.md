@@ -35,6 +35,7 @@ Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/master/CHA
 ## Commit
 
 Ensure all local changes are staged and committed (and not pushed) to the main branch.
+
 Use the `package.json` version number with a `v` prefix in the format `vX.X.X` (e.g. v1.6.5) for the message.
 
 ## Tag & Push
