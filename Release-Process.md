@@ -15,7 +15,7 @@ Bump the `package.json` version number as appropriate.
 Build the package locally and audit any dependencies to produce an up-to-date `package-lock.json`
 
 ```bash
-rm -rf node_modules
+rm -rf node_modules prebuilds
 npm i
 ```
 
@@ -51,6 +51,7 @@ When a tag is pushed, the GH actions system will automatically create prebuildif
 Once the [Github action](https://github.com/node-usb/node-usb/actions) has completed, download these binaries by running:
 
 ```bash
+rm -rf node_modules prebuilds
 npm run prebuild-download
 ```
 
