@@ -17,6 +17,7 @@ Build the package locally and audit any dependencies to produce an up-to-date `p
 ```bash
 rm -rf node_modules prebuilds
 npm i
+npm run prebuild
 ```
 
 ## Test
