@@ -34,11 +34,12 @@ Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/master/CHA
 
 ## Commit
 
-Ensure all local changes are staged and committed (and not pushed) to the main branch
+Ensure all local changes are staged and committed (and not pushed) to the main branch.
+Use the `package.json` version number with a `v` prefix in the format `vX.X.X` (e.g. v1.6.5) for the message.
 
 ## Tag & Push
 
-Use the `package.json` version number with a `v` prefix in the format `vX.X.X` (e.g. v1.6.5)
+Using the version with a `v` prefix as above for the tagname:
 
 ```bash
 git tag <tagname>
