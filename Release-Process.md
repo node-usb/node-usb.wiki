@@ -12,12 +12,11 @@ Bump the `package.json` version number as appropriate.
 
 ## Build
 
-Build the package locally and audit any dependencies to produce an up-to-date `package-lock.json`
+Build the package locally and audit any dependencies to produce an up-to-date `yarn.lock`
 
 ```bash
-rm -rf node_modules prebuilds
-npm i
-npm run prebuild
+yarn clean
+yarn
 ```
 
 ## Test
