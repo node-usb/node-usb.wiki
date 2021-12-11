@@ -24,7 +24,7 @@ yarn
 Have a compatible physical test device set up and connected to the local machine. ([Details](https://github.com/node-usb/node-usb-test-firmware))
 
 ```bash
-npm run full-test
+yarn full-test
 ```
 
 ## Changelog
@@ -54,7 +54,7 @@ Once the [Github action](https://github.com/node-usb/node-usb/actions) has compl
 
 ```bash
 rm -rf prebuilds
-npm run prebuild-download
+yarn prebuild-download
 ```
 
 ## Publish
