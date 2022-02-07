@@ -19,14 +19,6 @@ yarn clean
 yarn
 ```
 
-## Test
-
-Have a compatible physical test device set up and connected to the local machine. ([Details](https://github.com/node-usb/node-usb-test-firmware))
-
-```bash
-yarn full-test
-```
-
 ## Changelog
 
 Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/master/CHANGELOG.md) to reflect all changes in this release
@@ -55,6 +47,14 @@ Once the [Github action](https://github.com/node-usb/node-usb/actions) has compl
 ```bash
 rm -rf prebuilds
 yarn prebuild-download
+```
+
+## Test
+
+Have a compatible physical test device set up and connected to the local machine. ([Details](https://github.com/node-usb/node-usb-test-firmware))
+
+```bash
+yarn full-test
 ```
 
 ## Publish
