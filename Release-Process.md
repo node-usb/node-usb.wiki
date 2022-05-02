@@ -45,7 +45,7 @@ When a tag is pushed, the GH actions system will automatically create prebuildif
 Once the [Github action](https://github.com/node-usb/node-usb/actions) has completed, download these binaries by running:
 
 ```bash
-rm -rf prebuilds
+rm -rf prebuilds build
 yarn prebuild-download
 ```
 
