@@ -40,6 +40,9 @@ Using the version with a `v` prefix as above for the tagname:
 
 ```bash
 git tag <tagname>
+```
+
+```bash
 git push --atomic origin master <tagname>
 ```
 
@@ -73,5 +76,5 @@ npm publish
 To specify a tag (e.g, testing, alpha) use:
 
 ```bash
-npm publish --tag <tagname>
+npm publish --tag alpha
 ```
