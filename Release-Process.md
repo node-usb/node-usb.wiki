@@ -10,6 +10,10 @@ git submodule update --init
 
 Bump the `package.json` version number as appropriate.
 
+```
+npm version prerelease --preid=alpha
+```
+
 ## Build
 
 Build the package locally and audit any dependencies to produce an up-to-date `yarn.lock`
