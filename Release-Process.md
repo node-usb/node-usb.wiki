@@ -11,7 +11,7 @@ git submodule update --init
 Bump the `package.json` version number as appropriate.
 
 ```
-npm version prerelease --preid=alpha
+npm version patch
 ```
 
 ## Build
