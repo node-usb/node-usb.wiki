@@ -8,7 +8,7 @@ git submodule update --init
 
 ## Version
 
-Bump the `package.json` version number as appropriate.
+Bump the `package.json` version number as appropriate either manually `v<M.M.P>` or using:
 
 ```
 npm version <major|minor|patch>
@@ -36,7 +36,7 @@ Use the `package.json` version number with a `v` prefix in the format `vX.X.X` (
 
 ## Tag & Push
 
-Using the version with a `v` prefix as above for the tagname:
+If you didn't use `npm version`, tag the source using the version with a `v` prefix as above for the tagname:
 
 ```bash
 git tag <tagname>
