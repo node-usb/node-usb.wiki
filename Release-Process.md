@@ -1,7 +1,7 @@
 ## Checkout the main branch
 
 ```bash
-git checkout master
+git checkout main
 git pull
 git submodule update --init
 ```
@@ -26,7 +26,7 @@ yarn compile
 
 ## Changelog
 
-Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/master/CHANGELOG.md) to reflect all changes in this release
+Update the [CHANGELOG file](https://github.com/node-usb/node-usb/blob/main/CHANGELOG.md) to reflect all changes in this release
 
 ## Commit
 
@@ -43,7 +43,7 @@ git tag <tagname>
 ```
 
 ```bash
-git push --atomic origin master <tagname>
+git push --atomic origin main <tagname>
 ```
 
 ## Prebuilds
