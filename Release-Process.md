@@ -62,7 +62,7 @@ yarn prebuild-download
 Have a compatible physical test device set up and connected to the local machine. ([Details](https://github.com/node-usb/node-usb-test-firmware))
 
 ```bash
-yarn full-test
+yarn test
 ```
 
 ## Publish
