@@ -67,6 +67,12 @@ yarn test
 
 ## Publish
 
+To undertake a non-latest (simpleble) npm publish run:
+
+```bash
+npm publish --tag simpleble
+```
+
 To undertake a normal (latest) npm publish run:
 
 ```bash
