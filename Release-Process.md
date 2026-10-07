@@ -67,10 +67,10 @@ yarn test
 
 ## Publish
 
-To undertake a non-latest (simpleble) npm publish run:
+To undertake a non-latest (libusb) npm publish run:
 
 ```bash
-npm publish --tag simpleble
+npm publish --tag libusb
 ```
 
 To undertake a normal (latest) npm publish run:
