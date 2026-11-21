@@ -67,16 +67,16 @@ yarn test
 
 ## Publish
 
-To undertake a non-latest (libusb) npm publish run:
-
-```bash
-npm publish --tag libusb
-```
-
 To undertake a normal (latest) npm publish run:
 
 ```bash
 npm publish
+```
+
+To undertake a non-latest (libusb) npm publish run:
+
+```bash
+npm publish --tag libusb
 ```
 
 To specify a tag (e.g, testing, alpha) use:
