@@ -67,11 +67,7 @@ yarn test
 
 ## Publish
 
-To undertake a normal (latest) npm publish run:
-
-```bash
-npm publish
-```
+Don't publish to latest or it will stomp v3!
 
 To undertake a non-latest (libusb) npm publish run:
 
